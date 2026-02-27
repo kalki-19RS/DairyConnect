@@ -1,0 +1,9 @@
+<resources>
+    <string name="app_name">DairyConnect</string>
+
+    <string name="default_web_client_id">
+    988566235579-6ttljr9kajqdnuqc6k4c1db541v9gmm6.apps.googleusercontent.com
+    </string>
+
+
+</resources>
